@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif;
+        }
+        form{
+            font-size: 14px;
+            color: rgb(181, 173, 230);
+        }
+        .form-container{
+            width:430px;
+            padding:1px;
+            border: 1px solid black;
+        }
+        h2{
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+            margin-bottom: 1px;
+            margin-top: 1px;
+            background-color: rgb(233, 205, 255);
+        }
+        span{
+            font-weight: bold;
+        }
+        td{
+            padding:5px;
+
+        }
+        td.label{
+            font-size: 14px;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form>
+            <center>
+            <h2>Self Registration-Enter User Details</h2><hr>
+            <span>Note</span>:Enter User Details And Click Register to access the Workgroup. <br>
+            User ID,Password,LastName or FirstName.and Email are required fields</center>
+            <table>
+                <tr>
+                    <td class="label">User ID </td>
+                    <td><input type="text" name="userid" id="userid"></td>
+                </tr>
+                <tr>
+                    <td class="label">Password </td>
+                    <td><input type="password" name="password" id="password"></td>
+                </tr>
+                <tr>
+                    <td class="label">Confirm Password </td>
+                    <td><input type="password" name="password" id="password"></td>
+                </tr>
+                <tr>
+                    <td class="label">Last Name </td>
+                    <td><input type="text" name="lname" id="lname"></td>
+                </tr>
+                <tr>
+                    <td class="label">First Name </td>
+                    <td><input type="text" name="fname" id="fname"></td>
+                </tr>
+                <tr>
+                    <td class="label">Email </td>
+                    <td><input type="email" name="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td class="label">Company </td>
+                    <td><input type="text" name="company" id="company"></td>
+                </tr>
+                <tr>
+                    <td class="label">phone </td>
+                    <td><input type="number" name="phone" id="phone"></td>
+                </tr>
+                <tr>
+                    <td class="label">Fax </td>
+                    <td><input type="text" name="fax" id="fax"></td>
+                </tr>
+                <tr>
+                    <td class="label">Address 1 </td>
+                    <td><input type="text" name="address1" id="address1"></td>
+                </tr>
+                <tr>
+                    <td class="label">Address 2 </td>
+                    <td><input type="text" name="address2" id="address2"></td>
+                </tr>
+                <tr>
+                    <td class="label">City </td>
+                    <td><input type="text" name="city" id="city"></td>
+                </tr>
+                <tr>
+                    <td class="label">State / Province </td>
+                    <td><input type="text" name="satae" id="state"></td>
+                </tr>
+                <tr>
+                    <td class="label">Zip / Pincode </td>
+                    <td><input type="number" name="zip" id="zip" maxlength="6"></td>
+                </tr>
+                <tr>
+                    <td class="label">Country </td>
+                    <td><input type="text" name="country" id="country"></td>
+                </tr>
+                <tr>
+                    <td class="label">Comment </td>
+                    <td><input type="text" name="comment" id="comment"></td>
+                </tr>
+            </table>
+            <br>
+            <center>
+            <input type="submit" value="Register">
+            <input type="button" value="Cancel">
+            </center>
+        </form>
+    </div>
+</body>
+</html>

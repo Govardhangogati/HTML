@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .form-container{
+            border: 4px dotted black;
+            width:500px;
+            padding:5px;
+            background:linear-gradient(rgb(30, 157, 208),rgb(212, 100, 167));
+        }
+        table{
+            width: 100%;
+        }
+        td{
+            font-size: 10px;
+            padding: 5px;
+            color: white;
+        }
+        td.label{
+            font-size: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"]{
+            width: 200px;
+            height:10px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+    <div class="form-container">
+        <form>
+            <table>
+                <tr>
+                    <td class="label">First Name:</td>
+                    <td><input type="text" name="fname" maxlength="50">(Max 50 Characters Allowed)</td>
+                </tr>
+                <tr>
+                    <td class="label">Last Name:</td>
+                    <td><input type="text" name="lname" maxlength="50">(Max 50 Characters Allowed)</td>
+                </tr>
+                <tr>
+                    <td class="label">Email ID</td>
+                    <td><input type="email" name="email"></td>
+                </tr>
+                <tr>
+                    <td class="label">Mobile Number:</td>
+                    <td><input type="number" name="number" maxlength="10">(10 digits allowed)</td>
+                </tr>
+                <tr>
+                    <td class="label">Gender:</td>
+                    <td><input type="radio" name="gender" id="gender">male <input type="radio" name="gender" id="gender">female</td>
+                </tr>
+                <tr>
+                    <td class="label">Date Of Birth(DOB):</td>
+                    <td><input type="date" name="date" id="date"></td>
+                </tr>
+                <tr>
+                    <td class="label">Address</td>
+                    <td><textarea name="address" id="address" style="width:200px;height:50px"></textarea></td>
+                </tr>
+                <tr>
+                    <td class="label">
+                        City:
+                    </td>
+                    <td><input type="text"name="city" id="city" maxlength="50">(Max 50 characters allowed)</td>
+                </tr>
+                <tr>
+                    <td class="label">Pincode</td>
+                    <td><input type="number" name="pin" id="pin" maxlength="6"></td>
+                </tr>
+                <tr>
+                    <td class="label">State:</td>
+                    <td><input type="text" name="state" id="state" maxlength="50">(max 50 characters allowed)</td>
+                </tr>
+                <tr>
+                    <td class="label">Country:</td>
+                    <td><input type="text" name="country" id="country"></td>
+                </tr>
+                <tr>
+                    <td class="label">hobbies:</td>
+                    <td><input type="checkbox" name="hobbies" id="hobbies">Drawing <input type="checkbox">Singing <input type="checkbox">Dancing
+                    <input type="checkbox">Sketching <br><input type="checkbox">Others <input type="text" name="hobbies" id="hobbies" placeholder="Ex Teaching"></td>
+                </tr>
+                <tr>
+                    <td class="label">Qualification:</td>
+                    <td><input type="checkbox"> High School(10th) <br><input type="checkbox"> higher School(12th) <br><input type="checkbox"> Graduation(Bachelors)
+                    <br><input type="checkbox"> Post Graduation(Masters) <br><input type="checkbox"> Phd</td>
+                </tr>
+                <tr>
+                    <td class="label">Course Applied For:</td>
+                    <td><input type="checkbox"> BCA(Bachelor Of Computer Application) <br>
+                    <input type="checkbox"> B.Com(Bachelor Of Commerse) <br>
+                    <input type="checkbox"> B.Sc(Bachelor Of Science) <br>
+                    <input type="checkbox"> BA(Bachelor Of Arts) <br>
+                    <input type="checkbox">MCA(Master of Computer Applications) <br>
+                    <input type="checkbox">M.Com(Master Of Commerse) <br>
+                    <input type="checkbox"> M.SC(Master Of Science) <br>
+                    <input type="checkbox"> MA(Master Of Arts)</td>
+                </tr>
+            </table>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </div>
+    </center>
+</body>
+</html>

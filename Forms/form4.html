@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 4</title>
+
+    <style>
+        .form-container{
+            width: 450px;
+            border: 1px solid black;
+            padding:10px;
+            background-color: skyblue;
+        }
+        form{
+            margin-top: 10px;
+        }
+        label{
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form>
+            <label for="fname" style="margin-right: 22px;">Firstname:</label>
+            <input type="text" name="fname" id="fname"><br><br>
+            <label for="mname" style="margin-right: 10px;">Middlename:</label>
+            <input type="text" name="mname" id="mname"><br><br>
+            <label for="lname" style="margin-right: 22px;">Lastname:</label>
+            <input type="text" name="lname" id="lname"><br><br>
+            <label for="course">Course:</label>
+            <select name="course" id="course"  style="width: 70px;">
+                <option value="course">Course</option>
+                <option value="course">CSE</option>
+                <option value="course">ECE</option>
+                <option value="course">EEE</option>
+                <option value="course">MECHANICAL</option>
+                <option value="course">CIVIL</option>
+            </select><br><br>
+            <label for="gender">Gender:</label><br>
+            <input type="radio" name="gender" id="gender"> Male <br>
+            <input type="radio" name="gender" id="gender"> Female <br>
+            <input type="radio" name="gender" id="gendedr"> Others <br><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" value="+91" size="1">
+            <input type="number" name="phone" id="phone" maxlength="10"><br><br>
+            <label for="address">Address</label><br>
+            <textarea name="address" id="address" style="width:440px; height:50px"></textarea><br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email"><br><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password"><br><br>
+            <label for="password">Re-type password:</label>
+            <input type="password" name="password" id="password"><br><br>
+            <input type="submit" value="submit">
+        </form>
+
+    </div>
+</body>
+</html>
