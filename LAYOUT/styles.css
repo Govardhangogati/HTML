@@ -1,0 +1,152 @@
+body{
+    background-color: white;
+}
+
+.header{
+    display: flex;
+    background-color: white;
+    color: BLACK;
+    padding: 20px 40px;
+
+}
+
+
+.logo{
+    font-weight: bold;
+    font-size: 30px;
+    
+}
+
+div a{
+    margin-left: 150px;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+div select{
+    border: none;
+    font-size: 17px;
+    margin-left: 150px;
+    background-color: white;
+    color: black;
+
+}
+
+.icons{
+    margin-left: 150px;
+}
+i{
+    margin-left: 50px;
+}
+
+/* CONTENT */
+
+.content{
+    background-color: rgb(35, 101, 176);
+    padding: 30px;
+    display: flex;
+}
+.text h1{
+    font-weight: bold;
+    font-size: 60px;
+    color: white;
+}
+.text p{
+    font-size: 20px;
+    color: white;
+}
+button{
+    background-color: rgb(21, 21, 88);
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+}
+.content img{
+    margin-left: 300px;
+}
+
+
+
+.center-text{
+    background-color: white;
+    color: black;
+    margin-left: 75px;
+}
+
+/* PRODUCT CARDS */
+
+.products{
+    display: flex;
+    justify-content: center;
+
+}
+.product{
+    width: 300px;
+    border: 2px solid rgb(208, 199, 199);
+    border-radius: 20px;
+    margin: 20px;
+    
+}
+.product:hover{
+    transform: translate(-20px);
+    cursor: pointer;
+    box-shadow:0 0 10px 10px rgba(0,0,0,0.3);
+}
+
+#sofa1 img{
+    padding-left: 40px;
+    padding-top: 10px;
+}
+#sofa2 img{
+    padding-left: 40px;
+}
+
+#sofa3 img{
+    padding-left: 40px;
+    padding-top: 50px;
+}
+#sofa4 img{
+    padding-left: 40px;
+    padding-top: 20px;
+}
+
+
+#sofa1 p{
+    padding-top: 40px;
+    padding-left: 40px;
+}
+#sofa2 p{
+    padding-left: 40px;
+}
+
+#sofa3 p{
+    padding-top: 40px;
+    padding-left: 40px;
+}
+#sofa4 p{
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.product p{
+    font-family: bold;
+    font-size: 20px;
+}
+
+
+/* FOOTER */
+
+.footer{
+    display: flex;
+    background-color: rgb(30, 52, 52);
+    color: white;
+}
+
+.footer-info{
+    margin-left: 300px;
+}
+
+

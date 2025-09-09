@@ -1,0 +1,295 @@
+/* HEADER STARTS */
+
+header{
+    display: flex;
+    align-items: center;
+    background-color: rgb(172, 167, 167);
+}
+
+header .more{
+    display: none;
+}
+
+
+
+
+
+header div{
+    margin-left:60px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-left: 25px;
+}
+.icons{
+    margin-left: 150px;
+    margin-right: 150px;
+}
+header i{
+    cursor: pointer;
+    margin: 20px;
+}
+.search-button{
+    margin: 10px;
+}
+header button{
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+
+/* HEADER CLOSE */
+
+.summery{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(222, 217, 217);
+    padding: 20px 40px;
+    justify-content: center;
+}
+.lifestyle{
+    display: flex;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+   
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+}
+.lifestyle button{
+    color: #432ea2;
+    background-color: #b6aaea;
+    border: none;
+    border-radius: 4px;
+}
+
+.technology-travel{
+    display: flex;
+    gap: 10px;
+}
+.card{
+    display: flex;
+    width: 650px;
+    background-color: white;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.technology-travel .text{
+    font-size: 14px;
+}
+.technology-travel button{
+    border: none;
+    border-radius: 4px;
+    color: purple;
+    background-color: #d2cbee;
+}
+
+.browser{
+    text-align: center;
+}
+
+
+.browser button{
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+.browser button:hover{
+    color: white;
+    background-color: black;
+}
+
+/* PRODUCTS */
+    .product-container{
+        display: flex;
+        flex-wrap: wrap;
+        margin: 30px 150px;
+        gap: 30px;
+        justify-content: center;
+    }
+    .product{
+        width: 350px;
+    }
+    .product p{
+        font-size: 12px;
+    }
+   
+
+    .profile{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .menu{
+        display: flex;
+        gap: 5px;
+        margin: 0;
+        padding: 0;
+    }
+    .menu li{
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+    .profile button{
+        padding: 6px 10px;
+        margin-left: 30px;
+        border: none;
+        border-radius: 5px;
+    }
+    .product i{
+        font-size: 10px;
+        text-align: center;
+    }
+.lifestyle li{
+    font-size: 15px;
+    padding:5px 20px;
+}
+.technology-travel li{
+    font-size: 15px;
+    padding:5px 20px;
+}
+
+#technology{
+    color: #432ea2;
+    background-color: #b6aaea;
+}
+#lifestyle{
+    color: rgb(70, 10, 70);
+    background-color: #d2cbee;
+}
+#travel{
+    color: green;
+    background-color: greenyellow;
+}
+
+#technology:hover{
+    color: rgb(70, 10, 70);
+    background-color: rgb(200, 118, 200);
+}
+#lifestyle:hover{
+    color: rgba(197, 195, 214, 0.951);
+    background-color: #716fd3;
+}
+#travel:hover{
+    color: green;
+    background-color: rgb(158, 181, 158);
+}
+
+center .btn{
+    width: 130px;
+    height: 30px;
+    background-color: white;
+    border: 1px solid;
+}
+
+
+.author-header{
+    display: flex;
+    align-items: center;
+    margin-left: 80px;
+    margin-right: 80px;
+    justify-content: space-between;
+    border-bottom: 2px solid rgb(137, 131, 131);
+}
+.author-header p{
+    margin: 0;
+    margin-right: 150px;
+}
+.author-header h1{
+    margin: 0;
+}
+
+.authors{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+.author{
+    display: flex;
+    width: 500px;
+    background-color: rgb(189, 182, 182);
+    align-items: center;
+    padding: 5px;
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.author img{
+    border-radius: 50%;
+}
+
+.subscribe-container{
+    padding: 50px;
+    background-color: whitesmoke;
+}
+.subscribe{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    gap: 200px;
+    border-radius: 10px;
+}
+.subscribe .submit input{
+    background-color: rgb(161, 157, 157);
+    color: black;
+    border-radius: 5px;
+    border: none;
+    height: 20px;
+}
+.subscribe .submit input:hover{
+    background-color: black;
+    color: white;
+    
+}
+
+.footer{
+    padding: 20px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(189, 182, 182);
+}
+.footer i{
+    margin-left: 20px;
+}
+
+
+/* RESPONSING */
+
+@media (min-width:425px) and (max-width:767px){
+    header{
+       display: flex;
+       align-items: center;
+       justify-content: space-around;
+
+    }
+    header .anchor, header .icons,header .search-button{
+        visibility: hidden;
+    }
+
+    header .more{
+        display: block;
+    }
+
+    
+    
+
+    
+    
+}

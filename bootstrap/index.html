@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+    <!-- BOX MODEL:
+    -----------
+    PADDING
+        p;pt;pb;ps;pe
+    MARGIN
+        m;mt;mb;ms;me
+    BORDER
+
+    COLOR:
+    ________
+    PRIMARY
+    SECONDARY
+    WARNING
+    SUCCESS
+    DANGER
+    INFO
+    LIGHT
+    DARK -->
+
+
+    <!-- BORDER:
+    ___________
+    BORDER
+    rounded 
+    rounded-circle
+
+
+    CARDS:
+    __________
+    card
+    card-body
+    card-title
+    card-text
+
+
+    FORMS:
+    ______________
+    form-lable
+    form-control
+    is-valid
+    is-invalid
+    alert
+    floating
+
+ -->
+
+
+
+
+
+
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+    <div class="bg-danger p-5 border rounded-circle">
+        <h1 class="text-center text-light">WELCOME TO GOA</h1>
+        <p class="fs-5 fw-bold center ">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Amet earum repudiandae molestiae cupiditate voluptates perferendis soluta ad voluptate temporibus totam.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore non nisi omnis dolorem vel commodi id laboriosam inventore quae aliquam.</p>
+
+        
+    </div>
+
+    <table class="table table-striped table-dark table-hover">
+            <thead>
+            <tr>
+                <th>Firstname</th>
+                <th>Lastname</th>
+                <th>Email</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>John</td>
+                <td>Doe</td>
+                <td>john@example.com</td>
+            </tr>
+            <tr>
+                <td>Mary</td>
+                <td>Moe</td>
+                <td>mary@example.com</td>
+            </tr>
+            <tr>
+                <td>July</td>
+                <td>Dooley</td>
+                <td>july@example.com</td>
+            </tr>
+            </tbody>
+  </table>
+
+  <button class="btn bg-primary hover">primary</button>
+  <button class="btn bg-secondary">secondary</button>
+  <button class="btn bg-warning">warning</button>
+  <button class="btn bg-danger">danger</button>
+  <button class="btn bg-info">info</button>
+  <button class="btn bg-success">success</button>
+  <button class="btn bg-light">light</button>
+  <button class="btn bg-dark">dark</button>
+
+  <div class="card col-4 m-5">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/1200px-Altja_j%C3%B5gi_Lahemaal.jpg" alt="">
+
+    <div class="card-body">
+        <div class="card-title">
+            Nature
+        </div>
+        <div class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima cupiditate, alias repellendus perferendis beatae asperiores saepe vero? Qui, deserunt vel.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae sit sapiente blanditiis voluptas voluptates enim cupiditate atque harum ipsum? Neque libero dicta sapiente eos officiis, suscipit ullam doloremque magnam inventore.
+
+        </div>
+    </div>
+   
+
+   
+  </div>
+  <div class="form m-5">
+  <label for="email" class="form-lable">Email</label>
+  <input type="email" placeholder="email" id="email" class="form-control is-valid">
+  <label for="password" class="form-lable">Password</label>
+  <input type="password" placeholder="password" id="password" class="form-control is-invalid">
+  <div class="alert bg-success text-danger  mt-5 text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, voluptates.</div>
+  </div>
+
+  <form class="form-floating m-5">
+  <input type="email" class="form-control bg-dark text-light" id="floatingInputInvalid" placeholder="name@example.com">
+  <label for="floatingInputInvalid" class="text-light">Invalid input</label>
+</form>
+
+    <div class="btn-group">
+        <button type="button" class="btn btn-primary">Left</button>
+        <button type="button" class="btn btn-primary">Middle</button>
+        <button type="button" class="btn btn-primary">Right</button>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="parent row bg-warning">
+            <div class="col-1 p-3 border"> </div>
+            <div class="col-11 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-2 p-3 border"> </div>
+            <div class="col-10 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-3 p-3 border"> </div>
+            <div class="col-9 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-4 p-3 border"> </div>
+            <div class="col-8 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-5 p-3 border"> </div>
+            <div class="col-7 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-6 p-3 border"> </div>
+            <div class="col-6 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-7 p-3 border"> </div>
+            <div class="col-5 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-8 p-3 border"> </div>
+            <div class="col-4 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-9 p-3 border"> </div>
+            <div class="col-3 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-10 p-3 border"> </div>
+            <div class="col-2 p-3 border"> </div>
+        </div>
+        <div class="parent row bg-warning">
+            <div class="col-11 p-3 border"> </div>
+            <div class="col-1 p-3 border"> </div>
+        </div>
+    </div>
+
+
+<div class="row">
+  <div class="col-3">
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/1200px-Altja_j%C3%B5gi_Lahemaal.jpg" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-3">
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/1200px-Altja_j%C3%B5gi_Lahemaal.jpg" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-3">
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/1200px-Altja_j%C3%B5gi_Lahemaal.jpg" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-3">
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg/1200px-Altja_j%C3%B5gi_Lahemaal.jpg" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

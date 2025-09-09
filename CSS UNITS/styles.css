@@ -1,0 +1,23 @@
+/* div{
+    width: 550px;
+    height: 550px;
+    background-color: red;
+    background-image: url("../assets/fire.jpg");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-size: cover;
+
+
+} */
+
+/* BACKGROUND CLIP */
+
+h1{
+    color: transparent;
+    background-image: url("../assets/fire.jpg");
+    background-clip: text;
+    animation: fire 2s linear 0.5s infinite alternate forwards;
+}
+@keyframes fire{
+    100%{background position-x:200px}
+}

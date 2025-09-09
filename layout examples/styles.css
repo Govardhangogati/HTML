@@ -1,0 +1,153 @@
+
+.container{
+    background-color:aqua;
+    
+}
+
+.header{
+    display: flex;
+    background-color: rgb(71, 13, 13);
+    color: white;
+    padding: 20px 40px;
+}
+
+.logo{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+div a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-left: 150px;
+}
+select{
+    background-color: rgb(71, 13, 13);
+    border: none;
+    color: white;
+    font-size: 20px;
+    margin-left: 150px;
+}
+
+.header i{
+    margin-left: 150px;
+}
+
+/* CONTENT */
+
+.content{
+    color: black;
+    display: flex;
+    padding: 30px;
+    background-color: white;
+    
+}
+.text h1{
+    font-size: 70px;
+}
+.text p{
+    font-size: 20px;
+}
+
+button{
+    background-color:blueviolet;
+    border: none;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+button:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+
+.image{
+    margin-left: 350px;
+}
+
+.middle-text{
+    margin: 30px;
+    color: #0f172a;
+}
+
+.products{
+    display: flex;
+    justify-content: center;
+}
+.product{
+    width: 300px;
+    border: 1px solid rgb(187, 168, 168);
+    margin: 30px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+
+
+.footer{
+    display: flex;
+    background-color: rgb(167, 167, 36);
+}
+
+.footer-info {
+    margin-left: 250px;
+}
+
+#sofa1 img{
+    padding-left: 40px;
+    padding-top: 10px;
+}
+#sofa2 img{
+    padding-left:40px;
+}
+#sofa3 img{
+    padding-left: 50px;
+    padding-top: 50px;
+}
+#sofa4 img{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+
+#sofa1 p{
+    padding-left: 50px;
+    padding-top: 40px;
+}
+
+#sofa2 p{
+    padding-left: 50px;
+}
+
+#sofa3 p{
+    padding-left: 50px;
+    padding-top: 50px;
+}
+
+#sofa4 p{
+    padding-left: 50px;
+    padding-top: 50px;
+}
+
+.product:hover{
+    transform: translate(-20px);
+    box-shadow: 0 0 10px 10px rgb(125, 111, 111);
+}
+
+a:hover{
+    color: red;
+}
+
+select:hover{
+    color: red;
+}
+
+i:hover{
+    color:red;
+    cursor: pointer;
+}
+.product:hover{
+    color: red;
+}

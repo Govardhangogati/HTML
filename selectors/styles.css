@@ -1,0 +1,81 @@
+/* .cardcontainer{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+    gap: 30px;
+    justify-content: center;
+    background-color: aqua;
+    padding: 5px;
+}
+.card{
+    width: 320px;
+    border: 1px solid black;
+    text-align: center;
+    background-color: bisque;
+    height: 300px;
+}
+*{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2{
+    font-size: 30px;
+    color: blueviolet;
+}
+p{
+    color: rgb(165, 95, 42);
+}
+#diffcard{
+    background-color: rgb(20, 33, 121);
+} */
+
+
+
+/* .cardcontainer{
+    display: flex;
+    justify-content: center;
+    margin: 80px;
+    gap: 20px;
+}
+.card{
+
+    width: 300px;
+    border: 1px solid black;
+    text-align: center;
+    color: aquamarine;
+    background-color: aliceblue;
+}
+
+.card:hover{
+    transform: translate(-10px);
+    box-shadow: 0 8px 20px rgb(99, 99, 101);
+} */
+
+
+
+
+/* 
+.cardcontainer{
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    margin: 30px;
+    gap: 30px;
+}
+.card{
+    padding: 5px;
+    width: 350px;
+    text-align: center;
+    border: 1px solid black;
+}
+.card:hover{
+    cursor: pointer;
+} */
+
+
+
+
+
+div p:nth-child(3){
+    color: red;
+}

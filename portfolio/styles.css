@@ -1,0 +1,387 @@
+body{
+    font-family: arial;
+
+}
+
+
+/* HEADER */
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 100px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin: 30px;
+}
+
+
+
+.anchor-hover{
+    display: none;
+}
+
+
+/* HEADER CLOSE */
+
+/* HOME */
+
+.home{
+    
+    display: flex;
+    justify-content: space-around;
+    margin: 50px;
+    align-items: center;
+}
+.home img{
+    border-radius: 50%;
+}
+
+.u{
+    text-decoration: underline;
+}
+
+.home h1{
+    font-size: 60px;
+    margin-bottom: 0;
+    font-weight: bolder;
+}
+#quali{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    margin-top: 0;
+    margin-left: 10px;
+    margin-bottom: 100px;
+}
+.home i{
+    font-size: 40px;
+    color: blue;
+}
+.home span{
+    font-size: 25px;
+}
+
+.about{
+    margin: 100px;
+}
+#para{
+    margin-top: 0;
+    font-family: 'Courier New';
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.icon{
+        position: relative;
+        display: none;
+    }
+    .anchor-hover{
+        position: absolute;
+        display: none; 
+    }
+
+    .services{
+        display: flex;
+        margin-left: 40px;
+        
+        gap: 50px;
+    }
+
+    .web{
+        width: 2500px;
+        font-size: 34px;
+        text-align: center;
+        align-items: center;
+        margin-top: 80px;
+        color: blue;
+        font-family: 'Courier New';
+        font-weight: bold;
+    }
+    .content{
+        font-size: 20px;
+    }
+    .content #second{
+        color: rgb(108, 104, 104);
+    }
+    .services .content a{
+        color: blue;
+        margin-left: 0;
+        font-size: 15px;
+    }
+
+     .contain{
+        display: flex;
+        margin: 100px;
+        justify-content: space-between;
+    }
+    .contain .what-i-do h1{
+        font-size: 50px;
+    }
+    .contain .what-i-do p{
+        font-size: 20px;
+        color: rgb(124, 121, 121);
+    }
+    .contain .arrow a{
+        font-size: 50px;
+        position: relative;
+    }
+    .contain .arrow i{
+        position: absolute;
+        top: 100px;
+    }
+
+    .skills{
+        display: flex;
+        justify-content: center;
+        margin: 100px;
+    }
+    .skills .card{
+        border: 1px solid rgb(177, 167, 167);
+        width: 450px;
+        padding:10px;
+    }
+    .skills .card{
+        font-size: 30px;
+    }
+    .skills .card p{
+        font-size: 16px;
+        color: rgb(97, 93, 93);
+    }
+    .skills .card i{
+        color: blue;
+    }
+
+    /* PORTFOLIO-TEXT */
+
+    .ptext{
+        display: flex;
+        margin: 100px;
+        font-size: 50px;
+        justify-content: space-between;
+        margin-bottom: 0;
+    }
+    .portfolio-container{
+        margin: 100px;
+        margin-top: 0;
+        
+
+    }
+    .portfolio-container .cards{
+        border: 1px solid;
+        width: 500px;
+
+    }
+
+
+
+
+/* MEDIA QUERIES */
+
+@media (min-width:320px) and (max-width:374px){
+    .header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 100px;
+    }
+    .anchor a{
+        display: none;
+    }  
+    .icon{
+        display: block;
+    }
+        
+    .icon:hover .anchor-hover{
+        display: block;
+    }
+
+
+    .home{
+        gap: 50px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (min-width:375px) and (max-width:424px){
+    .header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 100px;
+    }
+    .anchor a{
+        display: none;
+    }  
+    .icon{
+        display: block;
+    }
+        
+    .icon:hover .anchor-hover{
+        display: block;
+    }
+
+
+    .home{
+        gap: 50px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+   
+
+   
+}
+
+@media (min-width:425px) and (max-width:767px){
+    .header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 100px;
+    }
+    .anchor a{
+        display: none;
+    }  
+    .icon{
+        display: block;
+    }
+        
+    .icon:hover .anchor-hover{
+        display: block;
+    }
+
+
+    .home{
+        gap: 50px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .services{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .web{
+
+        font-size: 34px;
+        color: blue;
+        font-family: 'Courier New';
+        font-weight: bold;
+    }
+    .content{
+        font-size: 20px;
+    }
+    .content #second{
+        color: rgb(108, 104, 104);
+    }
+    .contain{
+        display: flex;
+    }
+    .skills{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+   
+}
+
+@media (min-width:768px) and (max-width:1023px){
+    .header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 100px;
+    }
+    .anchor a{
+        display: inline-block;
+        font-size: 14PX;
+        margin: 10PX;
+    }  
+    .icon{
+        display: none;
+    }
+        
+    .icon:hover .anchor-hover{
+        display: block;
+    }
+
+    .home{
+    
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    align-items: center;
+}
+.home img{
+    border-radius: 50%;
+    width: 300px;
+}
+
+.u{
+    text-decoration: underline;
+}
+
+.home h1{
+    font-size: 40px;
+    margin-bottom: 0;
+    font-weight: bolder;
+}
+#quali{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    margin-top: 0;
+    margin-left: 10px;
+    margin-bottom: 100px;
+}
+.home i{
+    font-size: 20px;
+    color: blue;
+}
+.home span{
+    font-size: 15px;
+}
+
+.about{
+    margin: 100px;
+}
+#para{
+    margin-top: 0;
+    font-family: 'Courier New';
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.services{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .web{
+
+        font-size: 34px;
+        color: blue;
+        font-family: 'Courier New';
+        font-weight: bold;
+    }
+    .content{
+        font-size: 20px;
+    }
+    .content #second{
+        color: rgb(108, 104, 104);
+    }
+    .contain{
+        display: flex;
+    }
+    .skills{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+   
+}

@@ -1,0 +1,86 @@
+.header{
+    display: flex;
+    height: 50px;
+    background-color: aquamarine;
+    align-items: center; 
+    font-weight: bolder;
+    font-size: 20px; 
+    padding: 10px;
+    margin: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    margin-left: 300px;
+}
+.login{
+    position: relative;
+    display: inline-block;
+}
+.login-form{
+    position: absolute;
+    display: none;
+    width: 300px;
+    border: 1px solid rgb(212, 205, 205);
+    border-radius: 10px;
+    padding: 5px;
+    left: 80%;
+    background-color: aqua;
+}
+.login:hover .login-form{
+    display: block;
+}
+.login-form input{
+    width: 280px;
+    margin: 5px;
+    background-color: whitesmoke;
+    border-color: whitesmoke;
+    height: 30px;
+    color: rgb(36, 155, 53);
+}
+.login-form button{
+    width: 290px;
+    margin: 5px;
+    height: 25px;
+    font-size: 15px;
+    border: none;
+    background-color:rgb(36, 155, 53);
+    border-radius: 5px;
+}
+
+.products-container{
+    margin: 50px;
+    background-color: whitesmoke;
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 50%;
+    height: 550px;
+    border: 1px solid;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    background-color: white;
+    border-color:rgb(168, 162, 162);
+    
+}
+.cards{
+    width: 300px;
+    border: 1px solid;
+    height: 250px;
+    text-align: center;
+    background-color: whitesmoke;
+}
+.cards:hover{
+    transform: translate(-10px);
+    color: red;
+    box-shadow: 0 0 10px 10px rgb(114, 111, 111);
+}
+.cards:hover h1{
+    color: rgb(255, 0, 221);
+}

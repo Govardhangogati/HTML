@@ -1,0 +1,15 @@
+body{
+    position: relative;
+}
+
+#relative{
+    position:fixed;
+    top: 250px;
+    left: 650px;
+
+}
+#sticky{
+    position: absolute;
+    background-color: blueviolet;
+    top: 0px;
+}
