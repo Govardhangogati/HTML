@@ -11,7 +11,7 @@ body{
     align-items: center;
     margin-bottom: 100px;
 }
-a{
+.header a{
     text-decoration: none;
     color: black;
     margin: 30px;
@@ -152,6 +152,9 @@ a{
     .skills .card i{
         color: blue;
     }
+    .arrow a{
+        color: black;
+    }
 
     /* PORTFOLIO-TEXT */
 
@@ -163,15 +166,56 @@ a{
         margin-bottom: 0;
     }
     .portfolio-container{
+        display: flex;
         margin: 100px;
         margin-top: 0;
+        gap: 20px;
         
 
     }
-    .portfolio-container .cards{
-        border: 1px solid;
-        width: 500px;
+    .portfolio-container .card{
+        border: 1px solid whitesmoke;
+        width: 400px;
+        margin-top: 20px;
+        border-radius: 10px;
+        gap: 10px;
 
+    }
+    .portfolio-container .card p{
+        color: rgb(116, 113, 113);
+    }
+    .portfolio-container .card .text{
+        margin: 10px;
+    }
+
+    .contact{
+        display: flex;
+        justify-content: space-between;
+        margin: 10px ;
+        border-bottom: 1px solid rgb(163, 160, 160);
+        padding: 20px;
+    }
+    .contact .icons i{
+        font-size: 35px;
+        cursor: pointer;
+        margin-left: 20px;
+    }
+
+    .bio{
+        display: flex;
+        gap: 30px;
+        margin-left: 100px;
+    }
+    .bio-info{
+        width: 300px;
+        color: rgb(160, 157, 157);
+    }
+    .bio-info a{
+        color: rgb(160, 157, 157);
+    }
+    .bio-info p{
+        color: rgb(115, 114, 114);
+        font-weight: bold;
     }
 
 
@@ -287,6 +331,19 @@ a{
         display: flex;
         flex-wrap: wrap;
     }
+    .portfolio-container{
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
+    .contact{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .bio{
+        display: flex;
+        flex-wrap: wrap;
+    }
 
    
 }
@@ -382,6 +439,25 @@ a{
         display: flex;
         flex-wrap: wrap;
     }
+    .portfolio-container{
+        display: flex;
+        flex-wrap: wrap;
+        margin: 100px;
+        margin-top: 0;
+        gap: 20px;
+    }
+    .bio{
+        display: flex;
+        flex-wrap: wrap;
+    }
 
    
+}
+
+@media (min-width:1024px){
+    .portfolio-container{
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
 }
