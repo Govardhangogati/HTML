@@ -173,6 +173,12 @@ body{
         
 
     }
+
+    .portfolio-container a{
+        text-decoration: none;
+        color: black;
+    }
+
     .portfolio-container .card{
         border: 1px solid whitesmoke;
         width: 400px;
